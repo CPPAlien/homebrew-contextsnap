@@ -1,6 +1,6 @@
 cask "contextsnap" do
-  version "0.1.1"
-  sha256 "562fc121b4ecaf7d22c89dad5a3eb04aedb7a304eef40be07a856807545b4b83"
+  version "0.1.2"
+  sha256 "b31273fb06c4ee3c827aa03176688452b486bc057943e790e7357ae167f04f26"
 
   url "https://github.com/CPPAlien/ContextSnap/releases/download/v#{version}/ContextSnap-#{version}.dmg",
       verified: "github.com/CPPAlien/ContextSnap/"
